@@ -1,0 +1,8 @@
+[functions.invite-staff]
+verify_jwt = true
+
+[functions.create-payment]
+verify_jwt = false
+
+[functions.stripe-webhook]
+verify_jwt = false
